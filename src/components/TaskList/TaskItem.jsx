@@ -52,7 +52,7 @@ const TaskItem = ({ id ,title, description, status }) => {
           to={`/task/${id}`}
           className='px-4 py-2 bg-purple-500 text-white rounded'
         >
-          Далее
+          Подробнее
         </Link>
       </div>
     </div>
@@ -60,3 +60,4 @@ const TaskItem = ({ id ,title, description, status }) => {
 };
 
 export default TaskItem;
+
